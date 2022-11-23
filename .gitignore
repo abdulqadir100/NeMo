@@ -115,7 +115,6 @@ celerybeat-schedule
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -124,7 +123,6 @@ env.bak/
 venv.bak/
 
 # VSCode project settins
-.vscode/
 
 # Spyder project settings
 .spyderproject
@@ -175,3 +173,5 @@ examples/neural_graphs/*.yml
 .hydra/
 nemo_experiments/
 
+config.bat
+node_modules
